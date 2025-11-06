@@ -1,0 +1,75 @@
+/* NawaraCraft — Luxury Styles */
+
+/* Custom OKLCH Button Color */
+.btn-custom {
+  background-color: oklch(55.4% 0.135 66.442);
+}
+
+.btn-custom-shadow {
+  box-shadow: 0 10px 30px oklch(55.4% 0.135 66.442 / 0.5);
+}
+
+.btn-custom-shadow-xl {
+  box-shadow: 0 20px 50px oklch(55.4% 0.135 66.442 / 0.5);
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Refined reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger children for cascading reveals */
+.reveal:nth-child(1) { transition-delay: 0.1s; }
+.reveal:nth-child(2) { transition-delay: 0.2s; }
+.reveal:nth-child(3) { transition-delay: 0.3s; }
+.reveal:nth-child(4) { transition-delay: 0.4s; }
+.reveal:nth-child(5) { transition-delay: 0.5s; }
+.reveal:nth-child(6) { transition-delay: 0.6s; }
+
+/* Mobile nav menu */
+.nav-links.show {
+  display: flex !important;
+}
+
+/* Scroll-to-top button show/hide */
+#scrollToTop.show {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+/* Elegant text selection */
+::selection {
+  background: rgba(244, 194, 194, 0.35);
+  color: #5a5a5a;
+}
+
+/* Custom scrollbar (for webkit browsers) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fefcf9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F4C2C2;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f8d7da;
+}
